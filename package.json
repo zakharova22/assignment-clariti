@@ -1,0 +1,39 @@
+{
+  "name": "clariti",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:parallel": "playwright test --workers=4",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:smoke": "playwright test -g @smoke",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "report:allure": "allure generate allure-results -o allure-report --clean && allure open allure-report",
+    "report:junit": "cat test-results/junit-report.xml",
+    "report:all": "npm run report && npm run report:allure",
+    "test:ci": "playwright test --reporter=list,allure-playwright,junit",
+    "update-browsers": "playwright install --with-deps",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write .",
+    "pretest": "rimraf test-results allure-results allure-report playwright-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "@typescript-eslint/eslint-plugin": "latest",
+    "@typescript-eslint/parser": "latest",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^2.15.1",
+    "dotenv": "^17.2.1",
+    "eslint": "latest",
+    "eslint-config-prettier": "latest",
+    "prettier": "latest",
+    "rimraf": "^5.0.10"
+  }
+}

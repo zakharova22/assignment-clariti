@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "name": "Failed tests",
+      "messageRegex": ".*",
+      "matchedStatuses": ["failed"]
+    },
+    {
+      "name": "Product tests",
+      "messageRegex": ".*product.*",
+      "matchedStatuses": ["passed", "failed", "skipped"]
+    },
+    {
+      "name": "Cart tests",
+      "messageRegex": ".*cart.*",
+      "matchedStatuses": ["passed", "failed", "skipped"]
+    },
+    {
+      "name": "Login tests",
+      "messageRegex": ".*login.*",
+      "matchedStatuses": ["passed", "failed", "skipped"]
+    },
+    {
+      "name": "Checkout tests",
+      "messageRegex": ".*checkout.*",
+      "matchedStatuses": ["passed", "failed", "skipped"]
+    },
+    {
+      "name": "Broken tests",
+      "traceRegex": ".*",
+      "matchedStatuses": ["broken"]
+    }
+  ]
+}
